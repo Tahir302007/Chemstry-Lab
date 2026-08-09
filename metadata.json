@@ -1,0 +1,6 @@
+{
+  "name": "ChemLab - Virtual Chemistry Laboratory",
+  "description": "A high-fidelity virtual chemistry laboratory simulation with interactive glassware, custom reaction builder, liquid physics, precipitate and gas animations, pH and temperature monitoring.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
